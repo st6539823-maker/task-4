@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2 class="logo">MyPortfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <img src="profile.jpg" alt="Profile Photo">
+            <h1>Hello, I'm <span>Your Name</span></h1>
+            <p>Web Developer | Designer | Programmer</p>
+            <button onclick="scrollToSection('about')">Learn More</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web developer with skills in HTML, CSS, JavaScript.
+            I have completed several projects including web apps and responsive websites.
+        </p>
+
+        <h3>Education</h3>
+        <p>Bachelor's Degree in Computer Science</p>
+
+        <h3>Experience</h3>
+        <p>Intern at Prodigy Infotech - Web Development</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>Stopwatch App</h3>
+            <p>Web-based stopwatch using JavaScript</p>
+        </div>
+        <div class="project-card">
+            <h3>Tic-Tac-Toe Game</h3>
+            <p>Interactive game using HTML, CSS, JS</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
